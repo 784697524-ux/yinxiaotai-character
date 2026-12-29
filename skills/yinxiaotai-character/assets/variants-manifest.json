@@ -1,0 +1,654 @@
+{
+  "source_file": "yinxiaotai-source.pdf",
+  "source_sha256": "7af1541f218763762929f16dcc5aeff75d89b74bfe1c1c41b2e3a2c5103a85e4",
+  "page_count": 18,
+  "render_method": "pdftoppm -r 72 -png",
+  "coordinate_system": "crop_xyxy in 1920×1080 page render, left/top inclusive and right/bottom exclusive",
+  "note": "All crops preserve original image content including backgrounds, products, logos, people and pedestals; reference appearance and character context separately. No AI reconstruction.",
+  "assets": [
+    {
+      "id": "p01-gold-purple",
+      "file": "variants/p01-gold-purple.png",
+      "pdf_page": 1,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        750,
+        0,
+        1710,
+        1080
+      ],
+      "output_size": [
+        960,
+        1080
+      ],
+      "title_zh": "金发金裙紫眼眨眼，封面动作；源图足部被版面截断",
+      "context_zh": "封面、无完整脚部",
+      "sha256": "b41ad22f01545c874bebb1bd015844c867cf2a9f96fd6b9b20befde84e1d1553",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p03-botanical",
+      "file": "variants/p03-botanical.png",
+      "pdf_page": 3,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        76,
+        0,
+        635,
+        873
+      ],
+      "output_size": [
+        559,
+        873
+      ],
+      "title_zh": "绿白植物纹造型，Gucci 场景",
+      "context_zh": "联名模拟、坐姿",
+      "sha256": "7344f9501b11df6ae3d90afc1323a21cbf64617bd4ab5217900de93fd4b7b091",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p03-red-lipstick",
+      "file": "variants/p03-red-lipstick.png",
+      "pdf_page": 3,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        635,
+        0,
+        1293,
+        873
+      ],
+      "output_size": [
+        658,
+        873
+      ],
+      "title_zh": "黑发金角红裙金靴、拥口红",
+      "context_zh": "品牌及产品场景",
+      "sha256": "5a94fa7acf084a7100b69bc73ee8cccddeef3515911feaa961deacc084b36505",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p03-plaid-coat",
+      "file": "variants/p03-plaid-coat.png",
+      "pdf_page": 3,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        1294,
+        0,
+        1845,
+        873
+      ],
+      "output_size": [
+        551,
+        873
+      ],
+      "title_zh": "黑发金角、格纹风衣橙靴",
+      "context_zh": "联名模拟，正面",
+      "sha256": "862356ea753b7601ee4a2fc702f642af63f71506530f9e61d7affa7a73afd288",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p04-nike-sport",
+      "file": "variants/p04-nike-sport.png",
+      "pdf_page": 4,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        644,
+        0,
+        1286,
+        360
+      ],
+      "output_size": [
+        642,
+        360
+      ],
+      "title_zh": "彩色运动装、NIKE 字样",
+      "context_zh": "联名模拟，彩色背景及标志",
+      "sha256": "83b196d9c1718da57824916a545d171ffe44079e48f7e68b2490a4ffe996c8b3",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p04-red-newyear",
+      "file": "variants/p04-red-newyear.png",
+      "pdf_page": 4,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        1295,
+        0,
+        1920,
+        360
+      ],
+      "output_size": [
+        625,
+        360
+      ],
+      "title_zh": "黑发红金节庆礼裙、白色大蝴蝶结",
+      "context_zh": "品牌合作模拟，画面商品和标识",
+      "sha256": "bceab81f12103f1319494185a57af140afc2ccd58e1654dc5677e3a9f5fd3843",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p04-lamy-blue",
+      "file": "variants/p04-lamy-blue.png",
+      "pdf_page": 4,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        0,
+        741,
+        632,
+        1080
+      ],
+      "output_size": [
+        632,
+        339
+      ],
+      "title_zh": "蓝灰头发、蓝衣蓝靴、持笔",
+      "context_zh": "LAMY 联名模拟，含笔与标志",
+      "sha256": "d036525c5e6d63d974c9947f6b322d20e1c9b1fcba8842b782e999a042f412a4",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p06-pink-purple",
+      "file": "variants/p06-pink-purple.png",
+      "pdf_page": 6,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        250,
+        40,
+        690,
+        490
+      ],
+      "output_size": [
+        440,
+        450
+      ],
+      "title_zh": "粉紫发粉裙、黑角、紫色鞋，坐姿",
+      "context_zh": "包含座椅，整体参考",
+      "sha256": "cfa50c5eb03b7f7ade2c9369b3e2e4bfa29b511f18d4bb25aa5e7d321693b32e",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p06-white-gold-multiview",
+      "file": "variants/p06-white-gold-multiview.png",
+      "pdf_page": 6,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        981,
+        0,
+        1920,
+        538
+      ],
+      "output_size": [
+        939,
+        538
+      ],
+      "title_zh": "白头金角浅金裙金靴，多角度",
+      "context_zh": "正、侧后及背面，含灰模和多个视角",
+      "sha256": "8c549f7c750a75e522c8cba3e8fd8b08904766050b15b5e788f7ff3b9c5c23f3",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p06-red-lipstick",
+      "file": "variants/p06-red-lipstick.png",
+      "pdf_page": 6,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        300,
+        585,
+        670,
+        1040
+      ],
+      "output_size": [
+        370,
+        455
+      ],
+      "title_zh": "黑发金角、红裙金靴，抱口红",
+      "context_zh": "口红和场景留在原图中",
+      "sha256": "63597f9ea60da8188242dc3e51bbb5847c4f3f652375f7d4a7cd3966f80e698d",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p06-orange-letter",
+      "file": "variants/p06-orange-letter.png",
+      "pdf_page": 6,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        1120,
+        580,
+        1500,
+        1000
+      ],
+      "output_size": [
+        380,
+        420
+      ],
+      "title_zh": "白头字母、橙袖白裙金靴，坐姿",
+      "context_zh": "角度近正面、坐姿，后方还有小像",
+      "sha256": "ab2bd8b1cbd14370af4aae9a7181bc3942312cdf4fdaefe64dfbcfd017609c05",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p07-red-festival",
+      "file": "variants/p07-red-festival.png",
+      "pdf_page": 7,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        170,
+        260,
+        505,
+        870
+      ],
+      "output_size": [
+        335,
+        610
+      ],
+      "title_zh": "黑发金角、红色白毛边裙、红靴",
+      "context_zh": "黑色背景；舞蹈动作",
+      "sha256": "34fce50c3100ce849406e860de2f220d57d676f3ea30e7578208dd2a37f3a060",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p07-gray-orange",
+      "file": "variants/p07-gray-orange.png",
+      "pdf_page": 7,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        555,
+        260,
+        900,
+        875
+      ],
+      "output_size": [
+        345,
+        615
+      ],
+      "title_zh": "灰发、橙角、橙色短袖连衣裙、灰靴",
+      "context_zh": "黑色背景及底座；正面",
+      "sha256": "c81f481a5c855bc5b4010cf25dffb1726fe4c121f5dbf4d5b4741dcd6f746036",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p07-orange-letter",
+      "file": "variants/p07-orange-letter.png",
+      "pdf_page": 7,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        920,
+        230,
+        1345,
+        875
+      ],
+      "output_size": [
+        425,
+        645
+      ],
+      "title_zh": "白头字母、橙角橙袖白裙、金靴",
+      "context_zh": "坐在橙色爱心；正面",
+      "sha256": "591cae54f3e37982d7f3c3c7936912846e80f20ce6d549a3189a0bc7e63232cc",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p07-white-letter",
+      "file": "variants/p07-white-letter.png",
+      "pdf_page": 7,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        1380,
+        280,
+        1730,
+        870
+      ],
+      "output_size": [
+        350,
+        590
+      ],
+      "title_zh": "白头金字、金角、白色字母裙、金靴",
+      "context_zh": "黑色背景及底座；正面",
+      "sha256": "1840da231a1ce3943e156efafa7e72fd5301f4ba4c523222851998a3b8b43e78",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p08-white-letter-display",
+      "file": "variants/p08-white-letter-display.png",
+      "pdf_page": 8,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "output_size": [
+        1920,
+        1080
+      ],
+      "title_zh": "白头金字白裙金靴，商场大装置",
+      "context_zh": "广场场景，体量与角色玩偶不同",
+      "sha256": "385659384d004523b6a21dbd205d52a382570fe6c5635abaa7eb4044f9485bd5",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p09-orange-letter-display",
+      "file": "variants/p09-orange-letter-display.png",
+      "pdf_page": 9,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "output_size": [
+        1920,
+        1080
+      ],
+      "title_zh": "橙袖字母裙坐姿，户外大装置",
+      "context_zh": "场景及人物留在原图中，非独立正面图",
+      "sha256": "fd1cb154287b2f4c2339d2c16a4507dd08a8cb25a727d2c403ea2e9c4f106c60",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p10-warm-white-installation",
+      "file": "variants/p10-warm-white-installation.png",
+      "pdf_page": 10,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        720,
+        1080
+      ],
+      "output_size": [
+        720,
+        1080
+      ],
+      "title_zh": "暖白头部与浅色身躯坐姿，门店灯光装置",
+      "context_zh": "亮光导致颜色和细节不确定；含真人",
+      "sha256": "d7c94e01ee2a312ab0af3e7507f29581a434996df7eaeb5bde55a4c6ce3e5769",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p12-clinique-front-back",
+      "file": "variants/p12-clinique-front-back.png",
+      "pdf_page": 12,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        160,
+        210,
+        1120,
+        1000
+      ],
+      "output_size": [
+        960,
+        790
+      ],
+      "title_zh": "灰发绿角、白裙绿靴、手持绿色产品，正背面",
+      "context_zh": "倩碧联名；带产品及标识",
+      "sha256": "8e551f3a7cf902d804af4037f49186d874a075b44835af72848a4e947f264ecd",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p13-clinique-mascot-suit",
+      "file": "variants/p13-clinique-mascot-suit.png",
+      "pdf_page": 13,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        1295,
+        680,
+        1846,
+        1080
+      ],
+      "output_size": [
+        551,
+        400
+      ],
+      "title_zh": "浅色头部、白衣薄荷绿靴真人玩偶",
+      "context_zh": "倩碧现场实拍，周围多人遮挡；下沿靠近页底",
+      "sha256": "7da7baa931bbf55416e8411a373c86205cbaee90f409e4853ec79b11c5b8b230",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p14-maogeping-brown",
+      "file": "variants/p14-maogeping-brown.png",
+      "pdf_page": 14,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        0,
+        100,
+        1176,
+        1080
+      ],
+      "output_size": [
+        1176,
+        980
+      ],
+      "title_zh": "黑发金角、棕色 M 字裙、黑靴，持粉盒和刷子",
+      "context_zh": "毛戈平联名；含产品和标志",
+      "sha256": "fe89be884bc054ebd2d1065d4bd984aecff653b94d32f20d184ddf1a955b00fb",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p14-maogeping-physical-views",
+      "file": "variants/p14-maogeping-physical-views.png",
+      "pdf_page": 14,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        1240,
+        460,
+        1920,
+        1080
+      ],
+      "output_size": [
+        680,
+        620
+      ],
+      "title_zh": "毛戈平棕裙玩偶实物正背与挂件",
+      "context_zh": "原页实物照片较小，有反光及品牌场景",
+      "sha256": "bb31ac59d2750fbf879535ac1b344c8cd1ee79b3d9154b77c4f2683935cc1a88",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p15-gold-laneige",
+      "file": "variants/p15-gold-laneige.png",
+      "pdf_page": 15,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        76,
+        40,
+        1030,
+        1080
+      ],
+      "output_size": [
+        954,
+        1040
+      ],
+      "title_zh": "金发金裙金靴、紫眼，抱紫色产品",
+      "context_zh": "兰芝联名海报；原图有产品遮挡",
+      "sha256": "fa76f62f795c8083d7e38015b0eb668fa4f0a11a77ea3bfe0db8a9f4afffa4e7",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p16-blue-laneige",
+      "file": "variants/p16-blue-laneige.png",
+      "pdf_page": 16,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        76,
+        40,
+        1030,
+        1080
+      ],
+      "output_size": [
+        954,
+        1040
+      ],
+      "title_zh": "黑发粉角、浅蓝裙白靴，手持粉扑",
+      "context_zh": "兰芝联名海报；坐姿，产品和背景保留",
+      "sha256": "4147725810e24079cb17be8012ae81713c241abff3e59f44f4d93ceff12c7706",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p17-lion-dance",
+      "file": "variants/p17-lion-dance.png",
+      "pdf_page": 17,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        721,
+        0,
+        1181,
+        515
+      ],
+      "output_size": [
+        460,
+        515
+      ],
+      "title_zh": "醒狮帽、红色节庆服，实物人偶",
+      "context_zh": "落地实物拍摄，含基座和场景",
+      "sha256": "5dab71f28ca06fbcb940a5fb2181984cc1746a343d3e229d73ac80f867f0c957",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p17-red-white-festival",
+      "file": "variants/p17-red-white-festival.png",
+      "pdf_page": 17,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        1182,
+        0,
+        1550,
+        515
+      ],
+      "output_size": [
+        368,
+        515
+      ],
+      "title_zh": "黑发红角、红白裙、红靴，手持圆形道具",
+      "context_zh": "品牌标识、辣椒道具及基座",
+      "sha256": "abf28f505158c370a866a94b0d74fb22429e5161ddb1b8503bbbd38846fddeb4",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p17-cow-chef",
+      "file": "variants/p17-cow-chef.png",
+      "pdf_page": 17,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        1550,
+        0,
+        1920,
+        515
+      ],
+      "output_size": [
+        370,
+        515
+      ],
+      "title_zh": "黑发橙角、黑白拼色裙、橙靴，手持长勺",
+      "context_zh": "含道具、标识和基座",
+      "sha256": "c195a0d71e5bc13c80275aa9fe5af7f98128a2140b497849e6d16978dc3bfcf4",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    },
+    {
+      "id": "p17-maogeping-photo",
+      "file": "variants/p17-maogeping-photo.png",
+      "pdf_page": 17,
+      "page_render_size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        720,
+        515,
+        1920,
+        1080
+      ],
+      "output_size": [
+        1200,
+        565
+      ],
+      "title_zh": "棕色 M 字裙黑靴，持粉盒刷子",
+      "context_zh": "毛戈平联名实拍，环境含品牌商品",
+      "sha256": "74738a34439b011ae19a6a95d4735813f3f39b1dcb2ab94101d0760597abef6e",
+      "method": "Poppler PDF page render 72 dpi, direct rectangular crop; no generative redraw"
+    }
+  ]
+}

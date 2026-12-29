@@ -1,0 +1,95 @@
+{
+  "created_on": "2026-11-05",
+  "source_title": "银小泰整理.pdf",
+  "source_cover_title": "Mei Mei / 2021 Intime Character Guideline",
+  "source_pages": 18,
+  "source_package_path": "assets/yinxiaotai-source.pdf",
+  "source_sha256": "7af1541f218763762929f16dcc5aeff75d89b74bfe1c1c41b2e3a2c5103a85e4",
+  "default_variant": "white-gold-p6",
+  "variants_not_interchangeable": [
+    "white-gold-p6",
+    "white-gold-p7"
+  ],
+  "render_method": "Poppler pdftoppm, direct page/region extraction without generative redraw",
+  "assets": [
+    {
+      "file": "source-page-06.png",
+      "pdf_page": 6,
+      "operation": "direct_page_render",
+      "render_width": 1920,
+      "render_height": 1080,
+      "sha256": "46121e655608c1165db4a923a6307cfb28d18a0ad6f976f1b32bffc26ef7536b"
+    },
+    {
+      "file": "source-page-07.png",
+      "pdf_page": 7,
+      "operation": "direct_page_render",
+      "render_width": 1920,
+      "render_height": 1080,
+      "sha256": "fc1f665731fb79aaf81c2dfad7c75bc40d99b77875f7b56d85152f29b164e7c3"
+    },
+    {
+      "file": "source-page-08.png",
+      "pdf_page": 8,
+      "operation": "direct_page_render",
+      "render_width": 1920,
+      "render_height": 1080,
+      "sha256": "8fb0806d42074f310609f7f29d2d9af0ffcc414e9817af249b5cb811dfeb2fff"
+    },
+    {
+      "file": "white-gold-p6-multiview.png",
+      "pdf_page": 6,
+      "operation": "document_region_render",
+      "source_render_size": [
+        1920,
+        1080
+      ],
+      "region_xywh": [
+        960,
+        0,
+        960,
+        540
+      ],
+      "variant_id": "white-gold-p6",
+      "sha256": "25cc6dc9e3c61c52844055ce39709b8b8f93072517eede0efecb8dfb15369846"
+    },
+    {
+      "file": "white-gold-p6-front.png",
+      "pdf_page": 6,
+      "operation": "document_region_render",
+      "source_render_size": [
+        1920,
+        1080
+      ],
+      "region_xywh": [
+        1340,
+        70,
+        280,
+        405
+      ],
+      "variant_id": "white-gold-p6",
+      "sha256": "4f80bb2fdcf23667e9a0cac2ca0b316c3519a4d7f1b457f646d467568eb92df3"
+    },
+    {
+      "file": "white-gold-p7-front.png",
+      "pdf_page": 7,
+      "operation": "document_region_render",
+      "source_render_size": [
+        1920,
+        1080
+      ],
+      "region_xywh": [
+        1380,
+        280,
+        350,
+        560
+      ],
+      "variant_id": "white-gold-p7",
+      "sha256": "d8b9cc3c074b34682a4564b4a7dc99450d540c41fc159f5711fb93cf207e4f36"
+    }
+  ],
+  "paid_services_called": false,
+  "trained_character_model": false,
+  "external_redistribution_license_provided": false,
+  "distribution_scope": "User-requested internal Yintai colleague character-reference suite"
+}

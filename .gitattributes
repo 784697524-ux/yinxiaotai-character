@@ -1,0 +1,7 @@
+skills/** -text
+*.pdf binary
+*.png binary
+*.jpg binary
+*.py text eol=lf
+README.md text eol=lf
+SHA256SUMS text eol=lf

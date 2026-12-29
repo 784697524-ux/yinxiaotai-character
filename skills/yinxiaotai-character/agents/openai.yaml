@@ -1,0 +1,4 @@
+interface:
+  display_name: "银小泰角色"
+  short_description: "选用银小泰原版卡通或银泰夜色拟人版 V2，设计妆造、动作和分镜"
+  default_prompt: "使用 $yinxiaotai-character 按我指定的卡通版或拟人版 V2 选图，沿用已有商品事实和镜头，写清角色动作、对白和参考素材。"
